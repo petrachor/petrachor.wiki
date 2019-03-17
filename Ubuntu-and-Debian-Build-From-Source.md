@@ -58,11 +58,11 @@ Make sure to replace the address with your newly created Petrichor address:
 
 Send Petra to another account:
 
-`curl -X POST --data '{"jsonrpc":"2.0","method":"eth_sendTransaction","params":[{"from": "0xf1eb6297b26ca3b56c3a6a4a698fe944827888ab", "value": "0x2540BE400", "to": "0xf1cc4c2d1651430f2794be72366c323205a2bf13"}],"id":1}' 127.0.0.1:3302`
+`curl -X POST --data '{"jsonrpc":"2.0","method":"eth_sendTransaction","params":[{"from": "0xf1abcdefb26ca3b56c3a6a4a698fe944827888ab", "value": "0x2540BE400", "to": "0xf1abcdef1651430f2794be72366c323205a2bf13"}],"id":1}' 127.0.0.1:3302`
 
 Check your account balance:
 
-`curl -X POST --data '{"jsonrpc":"2.0","method":"eth_getBalance","params":["0xf1cc4c2d1651430f2794be72366c323205a2bf13", "latest"],"id":1}' 127.0.0.1:3302`
+`curl -X POST --data '{"jsonrpc":"2.0","method":"eth_getBalance","params":["0xf1abcdef1651430f2794be72366c323205a2bf13", "latest"],"id":1}' 127.0.0.1:3302`
 
 All RPC commands can be found here:
 
