@@ -24,7 +24,7 @@ Download the Source Code:
 
 `git clone --recursive https://github.com/petrichor-dev/petrichor.git`
 
-`cd petrichor-dev`
+`cd petrichor`
 
 `mkdir build`
 
