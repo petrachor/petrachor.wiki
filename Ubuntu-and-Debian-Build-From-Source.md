@@ -34,11 +34,9 @@ Download the Source Code:
 
 `cmake --build .` or `make -j2` replace 2 with the number of cpu cores you would like to use.
 
-To begin syncing and using Petrichor:
+Create a new Petrichor wallet:
 
 `cd ~/petrichor/build/petrichor-key`
-
-Create a new Petrichor wallet:
 
 `./petrichor-key createwallet`
 
@@ -50,13 +48,13 @@ Networking
 * Router - forward port 30303 to the LAN IP of your mining device
 * Firewall - allow inbound connections from port 30303
 
-You can now begin syncing the blockchain, and mining:
+Start the Petrichor node:
 
 `cd ~/petrichor/build/petrichor`
 
 Make sure to replace the address with your newly created Petrichor address:
 
-`./petrichor --json-rpc-port 3302 --mining on --rpccorsdomain "*" -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
+`./petrichor --json-rpc-port 3302 --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
 
 Send Petra to another account:
 
