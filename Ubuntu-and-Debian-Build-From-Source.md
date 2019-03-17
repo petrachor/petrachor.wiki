@@ -2,7 +2,7 @@ Install Dependencies:
 
 `sudo apt update`
 
-`sudo apt install build-essential libleveldb-dev libmicrohttpd-dev g++ cargo`
+`sudo apt install build-essential libleveldb-dev libmicrohttpd-dev cargo`
 
 Install Cmake:
 
