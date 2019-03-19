@@ -20,7 +20,7 @@ Signature Scheme: Boneh–Lynn–Shacham
 
 Elliptic Curve Pairing: Barreto-Lynn-Scott - BLS12-381
 
-Main Net Launch: March 12, 2019 - 24:00 GMT
+Main Net Launch: March 12, 2019 - 24:00 UTC
 
 StakeModifier: Bitcoin Hash Block# 566795
 
