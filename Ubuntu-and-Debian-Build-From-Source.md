@@ -10,15 +10,13 @@ Install Cmake:
 
 `tar xfvz cmake-3.13.3-Linux-x86_64.tar.gz`
 
-`cd cmake-3.13.3-Linux-x86_64`
+`sudo cp -r cmake-3.13.3-Linux-x86_64/bin /usr/`
 
-`sudo cp -r bin /usr/`
+`sudo cp -r cmake-3.13.3-Linux-x86_64/share /usr/`
 
-`sudo cp -r share /usr/`
+`sudo cp -r cmake-3.13.3-Linux-x86_64/doc /usr/share/`
 
-`sudo cp -r doc /usr/share/`
-
-`sudo cp -r man /usr/share/`
+`sudo cp -r cmake-3.13.3-Linux-x86_64/man /usr/share/`
 
 Download the Source Code:
 
