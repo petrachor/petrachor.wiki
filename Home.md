@@ -5,6 +5,7 @@
 
 ## [Get Petra](https://github.com/petrichor-dev/petrichor/wiki/Get-Petra)
 * [Auction Information](https://github.com/petrichor-dev/petrichor/wiki/Auction-Information)
+* [Exchange Listings](https://github.com/petrichor-dev/petrichor/wiki/Get-Petra)
 
 ## [Specifications](https://github.com/petrichor-dev/petrichor/wiki/Specifications)
 
