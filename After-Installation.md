@@ -4,7 +4,7 @@ During the installation you created a Petrichor account. A private key was also 
 
 If you have a linux based operating system (including Mac OSX), we can use rsync. You can choose any destination for your backup, including a USB Drive or other internal/external drive. For this example we will create a backup in the home directory of our local machine.
 
-* Replace "vmuser" with the username you use to login to your virtual machine. This is usually "root".
+* Replace "vmuser" in both locations with the username you use to login to your virtual machine. This is usually "root".
 * Replace the IP address with the IP address of your virtual machine.
 * Replace "localuser" with the username you use to login to your local machine.
 
