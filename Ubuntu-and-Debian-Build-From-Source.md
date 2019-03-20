@@ -49,9 +49,13 @@ Once you have an account, create a Droplet.
 
 `./petrichor-key createwallet`
 
+Use a strong master passphrase. If your wallet it ever compromised, this passphrase will be its only security.
+
 ### Create a new Petrichor account:
 
 `./petrichor-key new <account_name>`
+
+Your master passphrase will secure all accounts inside your wallet. If you do not want a key passphrase, you can safely skip the key passphrase by leaving it blank.
 
 ### Networking - Only required for mining coins. Sending/Receiving/Syncing do not require open ports.
 * Firewall - allow inbound connections from port 30303 UDP and TCP
