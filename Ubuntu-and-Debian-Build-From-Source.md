@@ -18,7 +18,7 @@ Install Cmake:
 
 `sudo cp -r cmake-3.13.3-Linux-x86_64/man /usr/share/`
 
-Download the Source Code:
+Download and Compile the Source Code:
 
 `git clone --recursive https://github.com/petrichor-dev/petrichor.git`
 
@@ -42,19 +42,25 @@ Create a new Petrichor account:
 
 `./petrichor-key new <account_name>`
 
-Networking - Only required for staking coins. Sending/Receiving/Syncing do not require open ports.
-* Router - forward port 30303 UDP and TCP to the LAN IP of your mining device
+Networking - Only required for mining coins. Sending/Receiving/Syncing do not require open ports.
 * Firewall - allow inbound connections from port 30303 UDP and TCP
+* Skip if you are using a cloud instance. If you are on a home or office network; on the router, forward port 30303 UDP and TCP to the LAN IP address of your mining device.
 
 Start the Petrichor node:
 
 `cd ~/petrichor/build/petrichor`
 
-Make sure to replace the address with your newly created Petrichor address:
+Run the Petrichor node without mining:
+
+`./petrichor --json-rpc-port 3302 --listen 30303 -v 8`
+
+Run the Petrichor node with mining:
+
+Make sure to replace the address with your newly created Petrichor address
 
 `./petrichor --json-rpc-port 3302 --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
 
-Enter your Master Passphrase and Key Passphrase (if applicable) to begin staking with all accounts in the wallet.
+Enter your Master Passphrase and Key Passphrase (if applicable) to begin mining with all accounts in the wallet.
 
 Send Petra to another account. Change the "from" "to" and "value" parameter. Petra has 18 decimal places, and all digits must be included. For example, if you would like to send 100.5 Petra, use the format 100500000000000000000, then convert to hex 572B7B98736C20000.
 
