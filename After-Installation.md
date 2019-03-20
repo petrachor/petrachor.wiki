@@ -38,11 +38,11 @@ Make sure to replace the address with your Petrichor address.
 
 Enter your Master Passphrase and Key Passphrase (if applicable) to begin mining with all accounts in the wallet.
 
-Now that your node is up and running, we can detach from the screen with `Ctrl+a` `d`. This command will move the screen to the background and now we have a new console window. You can use this new console window to enter command in the next section, or you can close the console and your Petrichor node will keep on running.
+Now that your node is up and running, we can detach from the screen with `Ctrl+a` `d`. This will move the screen to the background and create a new console window. You can use this new console window to interact with your node (see below), or you can close the console window and your Petrichor node will continue running.
 
 To resume the Petrichor node console window, login to your virtual machine and enter `screen -r`.
 
-### Frequently Used Commands You Should Know
+### Frequently Used Commands - Petrichor RPC
 
 Sending Petra:
 
