@@ -1,7 +1,5 @@
 ### Backup Your Private Keys
 
-Analysts estimate that over 15% of Bitcoin has been [lost forever](http://fortune.com/2017/11/25/lost-bitcoins/).
-
 During the installation you created a Petrichor account. A private key was also created, and that private key is what allows you to prove ownership of your account. If you lose your private key, or the password you assigned to that private key, you will no longer have access to your Petrichor account including any funds that may reside on that account. Backing up your private key is the best way to make sure you never lose access to your Petra.
 
 If you have a linux based operating system (including Mac OSX), we can use rsync. You can choose any destination for your backup, including a USB Drive or other internal/external drive. For this example we will create a backup in home directory of our local machine.
