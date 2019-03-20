@@ -67,7 +67,7 @@ Run the Petrichor node without mining:
 
 Run the Petrichor node with mining:
 
-Make sure to replace the address with your newly created Petrichor address
+Make sure to replace the address with your Petrichor address.
 
 `./petrichor --json-rpc-port 3302 --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
 
