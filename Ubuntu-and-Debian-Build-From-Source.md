@@ -1,4 +1,4 @@
-Create a Virtual Machine Instance:
+### Create a Virtual Machine Instance:
 
 There are many providers to choose from. <a href="https://m.do.co/c/962820352efd" target="_blank">Digital Ocean</a> is our recommended provider.
 
@@ -9,13 +9,13 @@ Once you have an account, create a Droplet.
 * Add your SSH keys (linux: ~/.ssh/id_rsa.pub) or create a new one
 * Create the Droplet and and then connect to the console
 
-Install Dependencies:
+### Install Dependencies:
 
 `sudo apt update`
 
 `sudo apt install build-essential libleveldb-dev libmicrohttpd-dev cargo`
 
-Install Cmake:
+### Install Cmake:
 
 `wget https://github.com/Kitware/CMake/releases/download/v3.13.3/cmake-3.13.3-Linux-x86_64.tar.gz`
 
@@ -29,7 +29,7 @@ Install Cmake:
 
 `sudo cp -r cmake-3.13.3-Linux-x86_64/man /usr/share/`
 
-Download and Compile the Source Code:
+### Download and Compile the Source Code:
 
 `git clone --recursive https://github.com/petrichor-dev/petrichor.git`
 
@@ -43,21 +43,21 @@ Download and Compile the Source Code:
 
 `cmake --build .` or `make -j2` replace 2 with the number of cpu cores you would like to use.
 
-Create a new Petrichor wallet:
+### Create a new Petrichor wallet:
 
 `cd ~/petrichor/build/petrichor-key`
 
 `./petrichor-key createwallet`
 
-Create a new Petrichor account:
+### Create a new Petrichor account:
 
 `./petrichor-key new <account_name>`
 
-Networking - Only required for mining coins. Sending/Receiving/Syncing do not require open ports.
+### Networking - Only required for mining coins. Sending/Receiving/Syncing do not require open ports.
 * Firewall - allow inbound connections from port 30303 UDP and TCP
 * Skip if you are using a cloud instance. If you are on a home or office network; on the router, forward port 30303 UDP and TCP to the LAN IP address of your mining device.
 
-Start the Petrichor node:
+### Start the Petrichor node:
 
 `cd ~/petrichor/build/petrichor`
 
