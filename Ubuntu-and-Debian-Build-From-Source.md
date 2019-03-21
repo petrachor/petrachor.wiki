@@ -6,7 +6,7 @@ Once you have an account, create a Droplet.
 * Image: Debian
 * Choose a Plan: Standard, 2GB/1CPU
 * Choose a datacenter region: Your Choice
-* Add your SSH keys (linux: ~/.ssh/id_rsa.pub) or create a new one
+* Add your SSH key (linux: ~/.ssh/id_rsa.pub) or create a new one
 * Create the Droplet and and then connect to the console
 
 ### Install Dependencies:
@@ -49,7 +49,7 @@ Once you have an account, create a Droplet.
 
 `./petrichor-key createwallet`
 
-Use a strong master passphrase. If your wallet it ever compromised, this passphrase will be its only security.
+Use a strong master passphrase. If your wallet is ever compromised, this passphrase will be its only security.
 
 ### Create a new Petrichor account:
 
