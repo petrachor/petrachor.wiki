@@ -13,7 +13,7 @@ Once you have an account, create a Droplet.
 
 `sudo apt update`
 
-`sudo apt install build-essential libleveldb-dev libmicrohttpd-dev cargo`
+`sudo apt install build-essential libleveldb-dev libmicrohttpd-dev cargo git`
 
 ### Install Cmake:
 
