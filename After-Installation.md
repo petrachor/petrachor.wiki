@@ -9,6 +9,7 @@ If you have a unix based operating system (including Mac OSX), we can use rsync.
 * Replace "localuser" with the username you use to login to your local machine.
 
 Linux: `rsync -av vmuser@123.123.123.123:/home/vmuser/.petrichor/web3/keys /home/localuser/`
+
 Mac: `rsync -av vmuser@123.123.123.123:/home/vmuser/.petrichor/web3/keys /User/localuser/`
 
 Keep your backup in a safe place. If you copied your keys to a USB drive, a fireproof safe or bank safe would be an ideal location to store the keys.
