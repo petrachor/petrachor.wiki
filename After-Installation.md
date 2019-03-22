@@ -2,13 +2,14 @@
 
 During the installation you created a Petrichor account. A private key was also created, and that private key is what allows you to prove ownership of your account. If you lose your private key, or the password you assigned to that private key, you will no longer have access to your Petrichor account including any funds that may reside on that account. Backing up your private key is the best way to make sure you never lose access to your Petra.
 
-If you have a linux based operating system (including Mac OSX), we can use rsync. You can choose any destination for your backup, including a USB Drive or other internal/external drive. For this example we will create a backup in the home directory of our local machine.
+If you have a unix based operating system (including Mac OSX), we can use rsync. You can choose any destination for your backup, including a USB Drive or other internal/external drive. For this example we will create a backup in the home directory of our local machine.
 
 * Replace "vmuser" in both locations with the username you use to login to your virtual machine. This is usually "root".
 * Replace the IP address with the IP address of your virtual machine.
 * Replace "localuser" with the username you use to login to your local machine.
 
-`rsync -av vmuser@123.123.123.123:/home/vmuser/.petrichor/web3/keys /home/localuser/`
+Linux: `rsync -av vmuser@123.123.123.123:/home/vmuser/.petrichor/web3/keys /home/localuser/`
+Mac: `rsync -av vmuser@123.123.123.123:/home/vmuser/.petrichor/web3/keys /User/localuser/`
 
 Keep your backup in a safe place. If you copied your keys to a USB drive, a fireproof safe or bank safe would be an ideal location to store the keys.
 
