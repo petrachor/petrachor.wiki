@@ -7,7 +7,7 @@
 * [Auction Information](https://github.com/petrichor-dev/petrichor/wiki/Auction-Information)
 * [Exchange Listings](https://github.com/petrichor-dev/petrichor/wiki/Get-Petra)
 
-## [After Installation](https://github.com/petrichor-dev/petrichor/wiki/Auction-Information)
+## [After Installation](https://github.com/petrichor-dev/petrichor/wiki/After-Installation)
 
 ## [Specifications](https://github.com/petrichor-dev/petrichor/wiki/Specifications)
 
