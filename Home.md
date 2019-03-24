@@ -9,6 +9,10 @@
 
 ## [After Installation](https://github.com/petrichor-dev/petrichor/wiki/After-Installation)
 
+## Node Options Menu
+* [Petrichor Options](https://github.com/petrichor-dev/petrichor/wiki/Petrichor-Options)
+* [Petrichor-Key Options](https://github.com/petrichor-dev/petrichor/wiki/Petrichor-Key-Options)
+
 ## [Specifications](https://github.com/petrichor-dev/petrichor/wiki/Specifications)
 
 ## References
