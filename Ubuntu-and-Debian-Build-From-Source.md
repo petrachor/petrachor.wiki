@@ -45,15 +45,13 @@ Once you have an account, create a Droplet.
 
 ### Create a new Petrichor wallet:
 
-`cd ~/petrichor/build/petrichor-key`
-
-`./petrichor-key createwallet`
+`~/petrichor/build/petrichor-key/./petrichor-key createwallet`
 
 Use a strong master passphrase. If your wallet is ever compromised, this passphrase will be its only security.
 
 ### Create a new Petrichor account:
 
-`./petrichor-key new <account_name>`
+`~/petrichor/build/petrichor-key/./petrichor-key new <account_name>`
 
 Your master passphrase will secure all accounts inside your wallet. If you do not want a key passphrase, you can safely skip the key passphrase by leaving it blank.
 
@@ -65,12 +63,10 @@ Create additional accounts, by repeating this step.
 
 ### Start the Petrichor node:
 
-`cd ~/petrichor/build/petrichor`
-
-Run the Petrichor node without mining: `./petrichor --json-rpc-port 3302 --listen 30303 -v 8`
+Run the Petrichor node without mining: `~/petrichor/build/petrichor./petrichor --json-rpc-port 3302 --listen 30303 -v 8`
 
 OR
 
-Run the Petrichor node with mining. Make sure to replace the address with your Petrichor address: `./petrichor --json-rpc-port 3302 --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
+Run the Petrichor node with mining. Make sure to replace the address with your Petrichor address: `~/petrichor/build/petrichor./petrichor --json-rpc-port 3302 --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
 
 Enter your Master Passphrase and Key Passphrase (if applicable) to begin mining with all accounts in the wallet.
