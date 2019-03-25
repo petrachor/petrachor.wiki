@@ -26,13 +26,11 @@ With screen installed, start screen with the command `screen`
 
 Now that screen is running, you can start the Petrichor node:
 
-`cd ~/petrichor/build/petrichor`
-
-Run the Petrichor node without mining: `./petrichor --json-rpc-port 3302 --listen 30303 -v 8`
+Run the Petrichor node without mining: `~/petrichor/build/petrichor./petrichor --json-rpc-port 3302 --listen 30303 -v 8`
 
 OR
 
-Run the Petrichor node with mining. Make sure to replace the address with your Petrichor address: `./petrichor --json-rpc-port 3302 --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
+Run the Petrichor node with mining. Make sure to replace the address with your Petrichor address: `~/petrichor/build/petrichor./petrichor --json-rpc-port 3302 --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
 
 Enter your Master Passphrase and Key Passphrase (if applicable) to begin mining with all accounts in the wallet.
 
@@ -41,6 +39,10 @@ Now that your node is up and running, we can detach from the screen with `Ctrl+a
 To resume the Petrichor node console window, login to your virtual machine and enter `screen -r`.
 
 ### Frequently Used Commands - Petrichor RPC
+
+View a list of your accounts:
+
+`~/petrichor/build/petrichor-key/./petrichor-key list`
 
 Sending Petra:
 
