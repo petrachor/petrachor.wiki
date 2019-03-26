@@ -11,9 +11,7 @@ Once you have an account, create a Droplet.
 
 ### Install Dependencies:
 
-`sudo apt update`
-
-`sudo apt install -y git curl build-essential libleveldb-dev libmicrohttpd-dev cargo`
+`sudo apt update && sudo apt install -y git curl build-essential libleveldb-dev libmicrohttpd-dev cargo`
 
 ### Install Cmake:
 
@@ -21,25 +19,13 @@ Once you have an account, create a Droplet.
 
 `tar xfvz cmake-3.13.3-Linux-x86_64.tar.gz`
 
-`sudo cp -r cmake-3.13.3-Linux-x86_64/bin /usr/`
-
-`sudo cp -r cmake-3.13.3-Linux-x86_64/share /usr/`
-
-`sudo cp -r cmake-3.13.3-Linux-x86_64/doc /usr/share/`
-
-`sudo cp -r cmake-3.13.3-Linux-x86_64/man /usr/share/`
+`sudo cp -r cmake-3.13.3-Linux-x86_64/bin /usr/ && sudo cp -r cmake-3.13.3-Linux-x86_64/share /usr/ && sudo cp -r cmake-3.13.3-Linux-x86_64/doc /usr/share/ && sudo cp -r cmake-3.13.3-Linux-x86_64/man /usr/share/`
 
 ### Download and Compile the Source Code:
 
 `git clone --recursive https://github.com/petrichor-dev/petrichor.git`
 
-`cd petrichor`
-
-`mkdir build`
-
-`cd build`
-
-`cmake ..`
+`cd petrichor && mkdir build && cd build && cmake ..`
 
 `cmake --build .` or `make -j2` replace 2 with the number of cpu cores you would like to use.
 
