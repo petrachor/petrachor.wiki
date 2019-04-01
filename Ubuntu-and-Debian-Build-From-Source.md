@@ -1,12 +1,12 @@
 ### Create a Virtual Machine Instance:
 
-There are many providers to choose from. <a href="https://m.do.co/c/962820352efd" target="_blank">Digital Ocean</a> is our recommended provider.
+There are many providers to choose from. <a href="https://m.do.co/c/962820352efd" target="_blank">Digital Ocean</a> is has an easy to use interface if you are inexperienced with virtual machines.
 
-Once you have an account, create a Droplet.
+If you are using Digital Ocean, create a Droplet.
 * Image: Debian
 * Choose a Plan: Standard, 2GB/1CPU
 * Choose a datacenter region: Your Choice
-* Add your SSH key (linux: ~/.ssh/id_rsa.pub) or create a new one
+* Add your SSH key or skip to use a password
 * Create the Droplet and and then connect to the console
 
 ### Install Dependencies:
