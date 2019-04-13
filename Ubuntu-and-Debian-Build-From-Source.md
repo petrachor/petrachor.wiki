@@ -49,12 +49,12 @@ Create additional accounts, by repeating this step.
 
 ### Start the Petrichor node:
 
-Run the Petrichor node without mining: `~/petrichor/build/petrichor/./petrichor --json-rpc-port 3302 --listen 30303 -v 8`
+Run the Petrichor node without mining: `~/petrichor/build/petrichor/./petrichor -j --listen 30303 -v 8`
 
 OR
 
 Run the Petrichor node with mining. 
 
-Replace the Petrichor Address with the address you would like your staking rewards deposited. It does not need to be an address in your mining wallet: `~/petrichor/build/petrichor/./petrichor --json-rpc-port 3302 --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
+Replace the Petrichor Address with the address you would like your staking rewards deposited. It does not need to be an address in your mining wallet: `~/petrichor/build/petrichor/./petrichor -j --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
 
 Enter your Master Passphrase and Key Passphrase (if applicable) to begin mining with all accounts in the wallet.
