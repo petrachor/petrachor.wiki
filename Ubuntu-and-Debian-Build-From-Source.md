@@ -57,4 +57,4 @@ Run the Petrichor node with mining.
 
 Replace the Petrichor Address with the address you would like your staking rewards deposited. It does not need to be an address in your mining wallet: `~/petrichor/build/petrichor/./petrichor -j --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
 
-Enter your Master Passphrase and Key Passphrase (if applicable) to begin mining with all accounts in the wallet.
+Enter your Master Passphrase and or Key Passphrase to begin mining with each account in the wallet. You will need to repeat the Master Passphrase and or Key Passphrase for each account that you want to stake with.
