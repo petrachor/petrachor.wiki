@@ -46,9 +46,9 @@ View a list of your accounts:
 
 Sending Petra:
 
-Change the "from" "to" and "value" parameter. Petra has 18 decimal places, and all digits must be included. For example, if you would like to send 100.5 Petra, use the format 100500000000000000000, then [convert](https://www.rapidtables.com/convert/number/decimal-to-hex.html) to hexadecimal 572B7B98736C20000.
+Change the "from" "to" and "value" parameter. Petra has 18 decimal places, and all digits must be included. For example, if you would like to send 100.5 Petra, use the format 100500000000000000000, then [convert](https://www.rapidtables.com/convert/number/decimal-to-hex.html) to hexadecimal 0x572B7B98736C20000.
 
-`curl -X POST --data '{"jsonrpc":"2.0","method":"eth_sendTransaction","params":[{"from": "0xf1abcdefb26ca3b56c3a6a4a698fe944827888ab", "value": "0x572B7B98736C20000", "to": "0xf1abcdef1651430f2794be72366c323205a2bf13"}],"id":1}' 127.0.0.1:8545`
+`curl -X POST --data '{"jsonrpc":"2.0","method":"eth_sendTransaction","params":[{"from": "0xf1abcdefb26ca3b56c3a6a4a698fe944827888ab", "to": "0xf1abcdef1651430f2794be72366c323205a2bf13", "value": "0x572B7B98736C20000"}],"id":1}' 127.0.0.1:8545`
 
 Check your account balance:
 
