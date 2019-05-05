@@ -1,4 +1,4 @@
-# Petrichor Blockchain Wiki
+# Petrachor Blockchain Wiki
 
 ## [Installation Instructions](https://github.com/petrichor-dev/petrichor/wiki/Installation-Instructions)
 * Ubuntu and Debian - [Build From Source](https://github.com/petrichor-dev/petrichor/wiki/Ubuntu-and-Debian-Build-From-Source)
