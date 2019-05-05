@@ -25,19 +25,19 @@ If you are using Digital Ocean, create a Droplet.
 
 `git clone --recursive https://github.com/petrachor/petrachor.git`
 
-`cd petrichor && mkdir build && cd build && cmake ..`
+`cd petrachor && mkdir build && cd build && cmake ..`
 
 `cmake --build .` or `make -j2` replace 2 with the number of cpu cores you would like to use.
 
 ### Create a new Petrachor wallet:
 
-`~/petrachor/build/petrichor-key/./petrichor-key createwallet`
+`~/petrachor/build/petrachor-key/./petrachor-key createwallet`
 
 Use a strong master passphrase. If your wallet is ever compromised, this passphrase will be its only security.
 
 ### Create a new Petrichor account:
 
-`~/petrachor/build/petrichor-key/./petrichor-key new <account_name>`
+`~/petrachor/build/petrachor-key/./petrachor-key new <account_name>`
 
 Your master passphrase will secure all accounts inside your wallet. If you do not want a key passphrase, you can safely skip the key passphrase by leaving it blank.
 
@@ -49,12 +49,12 @@ Create additional accounts, by repeating this step.
 
 ### Start the Petrachor node:
 
-Run the Petrachor node without mining: `~/petrachor/build/petrichor/./petrichor -j --listen 30303 -v 8`
+Run the Petrachor node without mining: `~/petrachor/build/petrachor/./petrachor -j --listen 30303 -v 8`
 
 OR
 
 Run the Petrachor node with mining. 
 
-Replace the Petrachor Address with the address you would like your staking rewards deposited. It does not need to be an address in your mining wallet: `~/petrachor/build/petrichor/./petrichor -j --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
+Replace the Petrachor Address with the address you would like your staking rewards deposited. It does not need to be an address in your mining wallet: `~/petrachor/build/petrachor/./petrachor -j --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
 
 Enter your Master Passphrase and or Key Passphrase to begin mining with each account in the wallet. You will need to repeat the Master Passphrase and or Key Passphrase for each account that you want to stake with.
