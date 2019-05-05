@@ -35,7 +35,7 @@ If you are using Digital Ocean, create a Droplet.
 
 Use a strong master passphrase. If your wallet is ever compromised, this passphrase will be its only security.
 
-### Create a new Petrichor account:
+### Create a new Petrachor account:
 
 `~/petrachor/build/petrachor-key/./petrachor-key new <account_name>`
 
