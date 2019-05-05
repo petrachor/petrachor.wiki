@@ -1,22 +1,22 @@
 ### Backup Your Private Keys
 
-During the installation you created a Petrichor account. A private key was also created, and that private key is what allows you to prove ownership of your account. If you lose your private key, or the password you assigned to that private key, you will no longer have access to your Petrichor account including any funds that may reside on that account. Backing up your private key is the best way to make sure you never lose access to your Petra.
+During the installation you created a Petrachor account. A private key was also created, and that private key is what allows you to prove ownership of your account. If you lose your private key, or the password you assigned to that private key, you will no longer have access to your Petrachor account including any funds that may reside on that account. Backing up your private key is the best way to make sure you never lose access to your Petra.
 
 If your personal computer has unix based operating system (including Mac OSX), we can use rsync. You can choose any destination for your backup, including a USB Drive or other internal/external drive. For this example we will create a backup in the home directory of your personal computer.
 
 1. Open a terminal window on your personal computer.
 2. Copy and paste the appropriate command into the terminal.
-* Linux: `rsync -av vmuser@123.123.123.123:/home/vmuser/.petrichor/web3/keys /home/localuser/`
-* Mac: `rsync -av vmuser@123.123.123.123:/home/vmuser/.petrichor/web3/keys /User/localuser/`
+* Linux: `rsync -av vmuser@123.123.123.123:/home/vmuser/.petrachor/web3/keys /home/localuser/`
+* Mac: `rsync -av vmuser@123.123.123.123:/home/vmuser/.petrachor/web3/keys /User/localuser/`
 3. Replace "vmuser" in both locations with your virtual machine username. This is usually "root".
 4. Replace the IP address with the public IP address of your virtual machine.
 5. Replace "localuser" with your local machine username.
 
 Keep your backup in a safe place. If you copied your keys to a USB drive, a fireproof safe or bank safe would be an ideal location to store the keys.
 
-### Run Petrichor Node In The Background
+### Run Petrachor Node In The Background
 
-The best way to run your Petrichor node is by keeping it connected to the network. To do this we will use the application "screen". Screen allows us to start the Petrichor node, move it to the background, and then close the console window, without disconnecting from the Petrichor network.
+The best way to run your Petrachor node is by keeping it connected to the network. To do this we will use the application "screen". Screen allows us to start the Petrachor node, move it to the background, and then close the console window, without disconnecting from the Petrachor network.
 
 Screen comes preinstalled on some linux distributions. You can check by running `screen --version`. If it is not installed, execute one of the following commands:
 * Debian: `sudo apt install screen` 
@@ -24,25 +24,25 @@ Screen comes preinstalled on some linux distributions. You can check by running 
 
 With screen installed, start screen with the command `screen`
 
-Now that screen is running, you can start the Petrichor node:
+Now that screen is running, you can start the Petrachor node:
 
-Run the Petrichor node without mining: `~/petrichor/build/petrichor./petrichor -j --listen 30303 -v 8`
+Run the Petrachor node without mining: `~/petrachor/build/petrachor./petrachor -j --listen 30303 -v 8`
 
 OR
 
-Run the Petrichor node with mining. Make sure to replace the address with your Petrichor address: `~/petrichor/build/petrichor./petrichor -j --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
+Run the Petrachor node with mining. Make sure to replace the address with your Petrachor address: `~/petrachor/build/petrachor./petrachor -j --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
 
 Enter your Master Passphrase and Key Passphrase (if applicable) to begin mining with all accounts in the wallet.
 
-Now that your node is up and running, we can detach from the screen with `Ctrl+a` `d`. This will move the screen to the background and create a new console window. You can use this new console window to interact with your node (see below), or you can close the console window and your Petrichor node will continue running.
+Now that your node is up and running, we can detach from the screen with `Ctrl+a` `d`. This will move the screen to the background and create a new console window. You can use this new console window to interact with your node (see below), or you can close the console window and your Petrachor node will continue running.
 
-To resume the Petrichor node console window, login to your virtual machine and enter `screen -r`.
+To resume the Petrachor node console window, login to your virtual machine and enter `screen -r`.
 
-### Frequently Used Commands - Petrichor RPC
+### Frequently Used Commands - Petrachor RPC
 
 View a list of your accounts:
 
-`~/petrichor/build/petrichor-key/./petrichor-key list`
+`~/petrachor/build/petrachor-key/./petrachor-key list`
 
 Sending Petra:
 
