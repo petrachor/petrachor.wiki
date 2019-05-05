@@ -1,4 +1,4 @@
-Blockchain: Petrichor
+Blockchain: Petrachor
 
 Native Unit: Petra (PTA)
 
