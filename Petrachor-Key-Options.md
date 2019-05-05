@@ -14,7 +14,7 @@ Secret-store ("bare") operation modes:
 
 Secret-store configuration:
 
-    --secrets-path <path>  Specify Web3 secret-store path (default: "/home/chicken/.petrichor/web3/keys")
+    --secrets-path <path>  Specify Web3 secret-store path (default: "/home/chicken/.petrachor/web3/keys")
 
 Wallet operating modes:
 
@@ -46,7 +46,7 @@ anything important.
 Brainwallets are specified as: brain((#<HD-index>):<brain-phrase>), e.g. brain:PASSWORD.
 Wallet configuration:
 
-    --wallet-path <path>  Specify Ethereum wallet path (default: "/home/chicken/.petrichor/keys.info")
+    --wallet-path <path>  Specify Ethereum wallet path (default: "/home/user/.petrachor/keys.info")
 
     -m, --master <passphrase>  Specify wallet (master) passphrase.
 
