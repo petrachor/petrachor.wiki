@@ -1,19 +1,19 @@
 # Petrachor Blockchain Wiki
 
-## [Installation Instructions](https://github.com/petrichor-dev/petrichor/wiki/Installation-Instructions)
-* Ubuntu and Debian - [Build From Source](https://github.com/petrichor-dev/petrichor/wiki/Ubuntu-and-Debian-Build-From-Source)
+## [Installation Instructions](https://github.com/petrachor/petrachor/wiki/Installation-Instructions)
+* Ubuntu and Debian - [Build From Source](https://github.com/petrachor/petrachor/wiki/Ubuntu-and-Debian-Build-From-Source)
 
-## [Get Petra](https://github.com/petrichor-dev/petrichor/wiki/Get-Petra)
-* [Auction Information](https://github.com/petrichor-dev/petrichor/wiki/Auction-Information)
-* [Exchange Listings](https://github.com/petrichor-dev/petrichor/wiki/Get-Petra)
+## [Get Petra](https://github.com/petrachor/petrachor/wiki/Get-Petra)
+* [Auction Information](https://github.com/petrachor/petrachor/wiki/Auction-Information)
+* [Exchange Listings](https://github.com/petrachor/petrachor/wiki/Get-Petra)
 
-## [After Installation](https://github.com/petrichor-dev/petrichor/wiki/After-Installation)
+## [After Installation](https://github.com/petrachor/petrachor/wiki/After-Installation)
 
 ## Node Options Menu
-* [Petrichor Options](https://github.com/petrichor-dev/petrichor/wiki/Petrichor-Options)
-* [Petrichor-Key Options](https://github.com/petrichor-dev/petrichor/wiki/Petrichor-Key-Options)
+* [Petrachor Options](https://github.com/petrachor/petrachor/wiki/Petrachor-Options)
+* [Petrachor-Key Options](https://github.com/petrachor/petrachor/wiki/Petrachor-Key-Options)
 
-## [Specifications](https://github.com/petrichor-dev/petrichor/wiki/Specifications)
+## [Specifications](https://github.com/petrachor/petrachor/wiki/Specifications)
 
 ## References
 * [Short signatures from the Weil pairing](https://www.iacr.org/archive/asiacrypt2001/22480516.pdf)
