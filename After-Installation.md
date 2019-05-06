@@ -6,11 +6,10 @@ If your personal computer has unix based operating system (including Mac OSX), w
 
 1. Open a terminal window on your personal computer.
 2. Copy and paste the appropriate command into the terminal.
-* Linux: `rsync -av vmuser@123.123.123.123:/home/vmuser/.petrachor/web3/keys /home/localuser/`
-* Mac: `rsync -av vmuser@123.123.123.123:/home/vmuser/.petrachor/web3/keys /User/localuser/`
-3. Replace "vmuser" in both locations with your virtual machine username. This is usually "root".
+* Linux: `rsync -av vmuser@123.123.123.123:/home/source-user/.petrichor/web3/keys /home/target-user/`
+3. Replace "source-user" in both locations with your virtual machine username. This is usually "root".
 4. Replace the IP address with the public IP address of your virtual machine.
-5. Replace "localuser" with your local machine username.
+5. Replace "target-user" with your local machine username.
 
 Keep your backup in a safe place. If you copied your keys to a USB drive, a fireproof safe or bank safe would be an ideal location to store the keys.
 
@@ -26,11 +25,11 @@ With screen installed, start screen with the command `screen`
 
 Now that screen is running, you can start the Petrachor node:
 
-Run the Petrachor node without mining: `~/petrachor/build/petrachor./petrachor -j --listen 30303 -v 8`
+Run the Petrachor node without mining: `~/petrachor/build/petrachor/./petrachor -j --listen 30303 -v 8`
 
 OR
 
-Run the Petrachor node with mining. Make sure to replace the address with your Petrachor address: `~/petrachor/build/petrachor./petrachor -j --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
+Run the Petrachor node with mining. Make sure to replace the address with your Petrachor address: `~/petrachor/build/petrachor/./petrachor -j -m on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 8`
 
 Enter your Master Passphrase and Key Passphrase (if applicable) to begin mining with all accounts in the wallet.
 
