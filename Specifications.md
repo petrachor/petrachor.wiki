@@ -20,8 +20,6 @@ Signature Scheme: Boneh–Lynn–Shacham
 
 Elliptic Curve Pairing: Barreto-Lynn-Scott - BLS12-381
 
-Main Net Launch: March 12, 2019 - 24:00 UTC
+Main Net Launch: March 13, 2019
 
 StakeModifier: Bitcoin Hash Block# 566795
-
-Genesis Wallet address: 0xf1117143371af98add6d269a6c15de38bee9b885
