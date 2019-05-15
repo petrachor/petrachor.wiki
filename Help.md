@@ -1,0 +1,1 @@
+If you have any questions about Petrachor or if you have any trouble with installation, please reach out to us on our [Telegram Group](https://t.me/petrachor).
