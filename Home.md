@@ -6,9 +6,9 @@
 ## [Installation Instructions](https://github.com/petrachor/petrachor/wiki/Installation-Instructions)
 * Ubuntu and Debian - [Build From Source](https://github.com/petrachor/petrachor/wiki/Ubuntu-and-Debian-Build-From-Source)
 
-## [Get Petra](https://github.com/petrachor/petrachor/wiki/Get-Petra)
+## Get Petra
+* Hotbit Exchange [PTA/BTC](https://www.hotbit.io/exchange?symbol=PTA_BTC) [PTA/USDT](https://www.hotbit.io/exchange?symbol=PTA_USDT)
 * [Auction Information](https://github.com/petrachor/petrachor/wiki/Auction-Information)
-* [Exchange Listings](https://github.com/petrachor/petrachor/wiki/Get-Petra)
 
 ## [After Installation](https://github.com/petrachor/petrachor/wiki/After-Installation)
 
