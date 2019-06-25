@@ -18,6 +18,10 @@
 
 ## [Specifications](https://github.com/petrachor/petrachor/wiki/Specifications)
 
+## Petra Stats
+* Total Supply [decimal](https://explorer.petrachor.com/totalSupply/dec) [wei](https://explorer.petrachor.com/totalSupply/wei)
+* Circulating Supply [decimal](https://explorer.petrachor.com/circulatingSupply/dec) [wei](https://explorer.petrachor.com/circulatingSupply/wei)
+
 ## References
 * [A Scalable Proof-of-Stake Blockchain in the Open Setting](https://eprint.iacr.org/2017/656.pdf)
 * [Short signatures from the Weil pairing](https://www.iacr.org/archive/asiacrypt2001/22480516.pdf)
