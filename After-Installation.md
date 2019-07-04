@@ -25,11 +25,11 @@ With screen installed, start screen with the command `screen`
 
 Now that screen is running, you can start the Petrachor node:
 
-Run the Petrachor node without mining: `~/petrachor/build/petrachor/./petrachor -j --listen 30303 -v 4`
+Run the Petrachor node without mining: `~/petrachor/build/petrachor/./petrachor -j -v 4`
 
 OR
 
-Run the Petrachor node with mining. Make sure to replace the address with your Petrachor address: `~/petrachor/build/petrachor/./petrachor -j -m on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 4`
+Run the Petrachor node with mining. Make sure to replace the address with your Petrachor address: `~/petrachor/build/petrachor/./petrachor -j -m on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 -v 4`
 
 Enter your Master Passphrase and Key Passphrase (if applicable) to begin mining with all accounts in the wallet.
 
