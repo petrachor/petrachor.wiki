@@ -49,12 +49,12 @@ Create additional accounts, by repeating this step.
 
 ### Start the Petrachor node:
 
-Run the Petrachor node without mining: `~/petrachor/build/petrachor/./petrachor -j --listen 30303 -v 4`
+Run the Petrachor node without mining: `~/petrachor/build/petrachor/./petrachor -j -v 4`
 
 OR
 
 Run the Petrachor node with mining. 
 
-Replace the Petrachor Address with the address you would like your staking rewards deposited. It does not need to be an address in your mining wallet: `~/petrachor/build/petrachor/./petrachor -j --mining on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 --listen 30303 -v 4`
+Replace the Petrachor Address with the address you would like your staking rewards deposited. It does not need to be an address in your mining wallet: `~/petrachor/build/petrachor/./petrachor -j -m on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 -v 4`
 
 Enter your Master Passphrase and or Key Passphrase to begin mining with each account in the wallet. You will need to repeat the Master Passphrase and or Key Passphrase for each account that you want to stake with.
