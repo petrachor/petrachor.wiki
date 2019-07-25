@@ -18,7 +18,7 @@ Secret-store configuration:
 
 Wallet operating modes:
 
-    createwallet  Create an Ethereum master wallet.
+    createwallet  Create a Petrachor master wallet.
 
     list  List all keys available in wallet.
 
@@ -46,7 +46,7 @@ anything important.
 Brainwallets are specified as: brain((#<HD-index>):<brain-phrase>), e.g. brain:PASSWORD.
 Wallet configuration:
 
-    --wallet-path <path>  Specify Ethereum wallet path (default: "/home/user/.petrachor/keys.info")
+    --wallet-path <path>  Specify Petrachor wallet path (default: "/home/user/.petrachor/keys.info")
 
     -m, --master <passphrase>  Specify wallet (master) passphrase.
 
