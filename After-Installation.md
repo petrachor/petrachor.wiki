@@ -25,13 +25,15 @@ With screen installed, start screen with the command `screen`
 
 Now that screen is running, you can start the Petrachor node:
 
-Run the Petrachor node without mining: `~/petrachor/build/petrachor/./petrachor -j -v 4`
+Run the Petrachor node with mining. 
+
+Replace the Petrachor Address with the address you would like your staking rewards deposited. It does not need to be an address in your mining wallet: `~/petrachor/build/petrachor/./petrachor -j -m on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0`
+
+Enter your Master Passphrase or Key Passphrase to begin mining with each account in the wallet. You will need to repeat the Passphrase for each account that you want to stake with.
 
 OR
 
-Run the Petrachor node with mining. Make sure to replace the address with your Petrachor address: `~/petrachor/build/petrachor/./petrachor -j -m on -a f1abcdefcbe72d0d8052b9e3d4b6324d95941df0 -v 4`
-
-Enter your Master Passphrase and Key Passphrase (if applicable) to begin mining with all accounts in the wallet.
+Run the Petrachor node without mining: `~/petrachor/build/petrachor/./petrachor -j`
 
 Now that your node is up and running, we can detach from the screen with `Ctrl+a` `d`. This will move the screen to the background and create a new console window. You can use this new console window to interact with your node (see below), or you can close the console window and your Petrachor node will continue running.
 
