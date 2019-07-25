@@ -56,9 +56,9 @@ Client networking:
 
     --client-name <name>  Add a name to your client's version string (default: blank).
 
-    --bootstrap  Connect to the default Ethereum peer servers (default unless --no-discovery used).
+    --bootstrap  Connect to the default Petrachor peer servers (default unless --no-discovery used).
 
-    --no-bootstrap  Do not connect to the default Ethereum peer servers (default only when --no-discovery is used).
+    --no-bootstrap  Do not connect to the default Petrachor peer servers (default only when --no-discovery is used).
 
     -x,--peers <number>  Attempt to connect to a given number of peers (default: 11).
 
