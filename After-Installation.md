@@ -2,16 +2,7 @@
 
 During the installation you created a Petrachor account. A private key was also created, and that private key is what allows you to prove ownership of your account. If you lose your private key, or the password you assigned to that private key, you will no longer have access to your Petrachor account including any funds that may reside on that account. Backing up your private key is the best way to make sure you never lose access to your Petra.
 
-If your personal computer has unix based operating system (including Mac OSX), we can use rsync. You can choose any destination for your backup, including a USB Drive or other internal/external drive. For this example we will create a backup in the home directory of your personal computer.
-
-1. Open a terminal window on your personal computer.
-2. Copy and paste the appropriate command into the terminal.
-* Linux: `rsync -av vmuser@123.123.123.123:/home/source-user/.petrichor/web3/keys /home/target-user/`
-3. Replace "source-user" in both locations with your virtual machine username. This is usually "root".
-4. Replace the IP address with the public IP address of your virtual machine.
-5. Replace "target-user" with your local machine username.
-
-Keep your backup in a safe place. If you copied your keys to a USB drive, a fireproof safe or bank safe would be an ideal location to store the keys.
+Keep your backup in a safe place. If you copied your keys to a USB drive, a fireproof safe would be an ideal location to store the keys.
 
 ### Run Petrachor Node In The Background
 
