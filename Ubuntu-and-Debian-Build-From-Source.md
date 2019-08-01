@@ -43,10 +43,6 @@ Your master passphrase will secure all accounts inside your wallet. If you do no
 
 Create additional accounts, by repeating this step.
 
-### Networking - Allow other Petrachor nodes to sync the blockchain from your node
-* Firewall - allow inbound connections from port 30303 UDP and TCP
-* If you are on a home or office network; on the router, forward port 30303 UDP and TCP to the LAN IP address of your Petrachor node.
-
 ### Start the Petrachor node:
 
 Run the Petrachor node with mining. 
