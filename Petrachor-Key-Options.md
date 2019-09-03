@@ -46,7 +46,7 @@ anything important.
 Brainwallets are specified as: brain((#<HD-index>):<brain-phrase>), e.g. brain:PASSWORD.
 Wallet configuration:
 
-    --wallet-path <path>  Specify Petrachor wallet path (default: "/home/user/.petrachor/keys.info")
+    --wallet-path <path>  Specify Petrachor wallet path (default: "/home/user/.petrichor/keys.info")
 
     -m, --master <passphrase>  Specify wallet (master) passphrase.
 
