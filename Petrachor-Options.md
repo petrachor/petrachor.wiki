@@ -93,7 +93,7 @@ Client networking:
 
 General Options:
 
-    -d,--db-path,--datadir <path>  Load database from path (default: "/home/user/.petrachor").
+    -d,--db-path,--datadir <path>  Load database from path (default: "/home/user/.petrichor").
 
     -v,--verbosity <0 - 9>  Set the log verbosity from 0 to 9 (default: 8).
 
