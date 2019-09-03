@@ -14,7 +14,7 @@ Secret-store ("bare") operation modes:
 
 Secret-store configuration:
 
-    --secrets-path <path>  Specify Web3 secret-store path (default: "/home/chicken/.petrachor/web3/keys")
+    --secrets-path <path>  Specify Web3 secret-store path (default: "/home/user/.petrichor/web3/keys")
 
 Wallet operating modes:
 
