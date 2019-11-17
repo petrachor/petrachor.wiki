@@ -9,5 +9,4 @@ The consensus itself is very simple, and works a little bit like Bitcoin's Nakam
 
 This hash is generated using the BLS signature scheme and the BLS12-381 elliptic curve, in order to provide a secure random beacon. Once a miner finds a hash meeting the required difficulty, they can sign the block with their BLS private key, and add transactions to the blockchain. Anyone running a full node can easily verify that the block is valid by reproducing a hash of the 5 items listed above.
 
-Reference
-* [A Scalable Proof-of-Stake Blockchain in the Open Setting](https://eprint.iacr.org/2017/656.pdf)
+Reference: [A Scalable Proof-of-Stake Blockchain in the Open Setting](https://eprint.iacr.org/2017/656.pdf)
