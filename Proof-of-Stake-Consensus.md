@@ -9,8 +9,5 @@ The consensus itself is very simple, and works a little bit like Bitcoin's Nakam
 
 This hash is generated using the BLS signature scheme and the BLS12-381 elliptic curve, in order to provide a secure random beacon. Once a miner finds a hash meeting the required difficulty, they can sign the block with their BLS private key, and add transactions to the blockchain. Anyone running a full node can easily verify that the block is valid by reproducing a hash of the 5 items listed above.
 
-Speed...
-Petrachor is one of the first blockchains to use the BLS signature scheme. One great advantage of BLS is the ability to aggregate signatures. This means that we can implement Layer 2 solutions that handle instant finality, dApp interactions (smart contracts), and scale to billions of transactions per second. This off-chain network can then compress the data and batch a single transaction back to the core chain, keeping the on-chain state size as small as possible.
-
 More detailed information can be found here:
 * [A Scalable Proof-of-Stake Blockchain in the Open Setting](https://eprint.iacr.org/2017/656.pdf)
