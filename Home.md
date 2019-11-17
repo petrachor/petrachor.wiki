@@ -1,13 +1,14 @@
 # Petrachor Blockchain Wiki
 
+## [Proof of Stake Consensus](https://github.com/petrachor/petrachor/wiki/Proof-of-Stake-Consensus)
+
+## [Specifications](https://github.com/petrachor/petrachor/wiki/Specifications)
+
 ## [Help](https://github.com/petrachor/petrachor/wiki/Help)
 * [Telegram Group](https://t.me/petrachor)
 
 ## [Installation Instructions](https://github.com/petrachor/petrachor/wiki/Installation-Instructions)
 * Ubuntu and Debian - [Build From Source](https://github.com/petrachor/petrachor/wiki/Ubuntu-and-Debian-Build-From-Source)
-
-## Get Petra
-* [Auction Information](https://github.com/petrachor/petrachor/wiki/Auction-Information)
 
 ## [After Installation](https://github.com/petrachor/petrachor/wiki/After-Installation)
 
@@ -15,11 +16,12 @@
 * [Petrachor Options](https://github.com/petrachor/petrachor/wiki/Petrachor-Options)
 * [Petrachor-Key Options](https://github.com/petrachor/petrachor/wiki/Petrachor-Key-Options)
 
-## [Specifications](https://github.com/petrachor/petrachor/wiki/Specifications)
-
 ## Petra Stats
 * Total Supply [decimal](https://explorer.petrachor.com/totalSupply/dec) [wei](https://explorer.petrachor.com/totalSupply/wei)
 * Circulating Supply [decimal](https://explorer.petrachor.com/circulatingSupply/dec) [wei](https://explorer.petrachor.com/circulatingSupply/wei)
+
+## Get Petra
+* [Auction Information](https://github.com/petrachor/petrachor/wiki/Auction-Information)
 
 ## References
 * [A Scalable Proof-of-Stake Blockchain in the Open Setting](https://eprint.iacr.org/2017/656.pdf)
