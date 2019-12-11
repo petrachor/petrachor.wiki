@@ -12,7 +12,7 @@ Target Block Time: 30 minutes
 
 Minimum Coin Age: 256 blocks
 
-Inactive dilution rate: 3% per year
+Inactive Dilution Rate: 3% per year
 
 Compute Engine: Ethereum Virtual Machine
 
