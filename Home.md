@@ -17,8 +17,8 @@
 * [Petrachor-Key Options](https://github.com/petrachor/petrachor/wiki/Petrachor-Key-Options)
 
 ## Petra Stats
-* Total Supply [decimal](https://explorer.petrachor.com/totalSupply/dec) [wei](https://explorer.petrachor.com/totalSupply/wei)
-* Circulating Supply [decimal](https://explorer.petrachor.com/circulatingSupply/dec) [wei](https://explorer.petrachor.com/circulatingSupply/wei)
+* Total Supply      [with decimal](https://explorer.petrachor.com/totalSupply/dec)      [without decimal](https://explorer.petrachor.com/totalSupply/wei)
+* Circulating Supply      [with decimal](https://explorer.petrachor.com/circulatingSupply/dec)      [without decimal](https://explorer.petrachor.com/circulatingSupply/wei)
 
 ## Get Petra
 * [Auction Information](https://github.com/petrachor/petrachor/wiki/Auction-Information)
