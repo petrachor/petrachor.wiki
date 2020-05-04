@@ -20,9 +20,6 @@
 * Total Supply      [with decimal](https://explorer.petrachor.com/totalSupply/dec)      [without decimal](https://explorer.petrachor.com/totalSupply/wei)
 * Circulating Supply      [with decimal](https://explorer.petrachor.com/circulatingSupply/dec)      [without decimal](https://explorer.petrachor.com/circulatingSupply/wei)
 
-## Get Petra
-* [Auction Information](https://github.com/petrachor/petrachor/wiki/Auction-Information)
-
 ## References
 * [A Scalable Proof-of-Stake Blockchain in the Open Setting](https://eprint.iacr.org/2017/656.pdf)
 * [Short signatures from the Weil pairing](https://www.iacr.org/archive/asiacrypt2001/22480516.pdf)
