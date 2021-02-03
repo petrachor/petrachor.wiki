@@ -50,4 +50,4 @@ Your balance will be returned in hexadecimal format, so you will probably want t
 
 Most RPC commands can be found here:
 
-[Ethereum RPC Commands](https://github.com/ethereum/wiki/wiki/JSON-RPC)
+[Ethereum RPC Commands](https://eth.wiki/json-rpc/API)
