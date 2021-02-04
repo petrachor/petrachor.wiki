@@ -8,7 +8,7 @@
 * [Telegram Group](https://t.me/petrachor)
 
 ## [Installation Instructions](https://github.com/petrachor/petrachor/wiki/Installation-Instructions)
-* Ubuntu and Debian - [Build From Source](https://github.com/petrachor/petrachor/wiki/Ubuntu-and-Debian-Build-From-Source)
+* Debian - [Build From Source](https://github.com/petrachor/petrachor/wiki/Ubuntu-and-Debian-Build-From-Source)
 
 ## [After Installation](https://github.com/petrachor/petrachor/wiki/After-Installation)
 
