@@ -1,2 +1,2 @@
 ## Debian
-* [Build From Source](https://github.com/petrichor-dev/petrichor/wiki/Ubuntu-and-Debian-Build-From-Source)
+* [Build From Source](https://github.com/petrachor/petrachor/wiki/Debian-Build-From-Source)
