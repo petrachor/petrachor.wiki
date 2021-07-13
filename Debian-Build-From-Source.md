@@ -11,7 +11,7 @@ If you are using Digital Ocean, create a Droplet.
 
 ### Install Dependencies:
 
-`sudo apt update && sudo apt install -y git curl build-essential libleveldb-dev libmicrohttpd-dev cargo`
+`sudo apt update && sudo apt install -y git curl build-essential libleveldb-dev libmicrohttpd-dev rustc`
 
 ### Install Cmake:
 
