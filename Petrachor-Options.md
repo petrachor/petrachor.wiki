@@ -14,6 +14,10 @@ Client mode (default):
 
     --ipc  Enable IPC server (default: on).
 
+    --no-ws  Disable Websocket API (default: on).
+
+    --wsport Set Websocket API port (default: 8546).
+
     --ipcpath Set .ipc socket path (default: data directory)
 
     --admin-via-http  Expose admin interface via http - UNSAFE! (default: off).
