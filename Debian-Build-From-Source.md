@@ -4,7 +4,7 @@ There are many providers to choose from. <a href="https://m.do.co/c/962820352efd
 
 If you are using Digital Ocean, create a Droplet.
 * Image: Debian
-* Choose a Plan: Standard, 2GB/1CPU
+* Choose a Plan: Standard, 4GB/2CPU
 * Choose a datacenter region: Your Choice
 * Add your SSH key or skip to use a password
 * Create the Droplet and and then connect to the console
