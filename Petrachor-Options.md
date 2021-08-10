@@ -18,6 +18,10 @@ Client mode (default):
 
     --wsport Set Websocket API port (default: 8546).
 
+    --pruning Enable State pruning (default: off).
+    
+    --pruning-range Set the blocks range when the states are pruned (default: 1024 blocks).
+
     --ipcpath Set .ipc socket path (default: data directory)
 
     --admin-via-http  Expose admin interface via http - UNSAFE! (default: off).
