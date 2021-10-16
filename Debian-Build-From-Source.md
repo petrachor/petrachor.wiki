@@ -1,6 +1,6 @@
 ### Create a Virtual Machine Instance:
 
-There are many providers to choose from. <a href="https://m.do.co/c/962820352efd" target="_blank">Digital Ocean</a> is has an easy to use interface if you are inexperienced with virtual machines.
+There are many providers to choose from. <a href="https://m.do.co/c/962820352efd" target="_blank">Digital Ocean</a> has an easy to use interface if you are inexperienced with virtual machines.
 
 If you are using Digital Ocean, create a Droplet.
 * Image: Debian
