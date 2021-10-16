@@ -17,9 +17,7 @@ If you are using Digital Ocean, create a Droplet.
 
 `git clone --recursive https://github.com/petrachor/petrachor.git`
 
-`cd petrachor && mkdir build && cd build && cmake ..`
-
-`cmake --build .` or `make -j2` replace 2 with the number of cpu cores you would like to use.
+`cd petrachor && mkdir build && cd build && cmake .. && make`
 
 ### Create a new Petrachor wallet:
 
